@@ -12,7 +12,7 @@ class DummyDataInitializer(private val productRepository: ProductRepository) : C
 
     private val log = LoggerFactory.getLogger(DummyDataInitializer::class.java)
 
-    override fun run(vararg args: String?) {
+    override fun run(vararg args: String) {
         if (productRepository.count() == 0L) {
             log.info("Adatbázis üres. Termékek letöltése a dummyjson.com-ról...")
             
